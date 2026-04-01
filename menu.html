@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Snow | Menu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Menu Specific Grid Adjustments */
+        .menu-section {
+            padding: 40px 5%;
+            text-align: center;
+        }
+
+        .menu-title {
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .menu-card {
+            background: var(--l-blue);
+            border-radius: 35px;
+            border: 4px solid var(--l-blue); /* The Border */
+            overflow: hidden;
+            transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .menu-card:hover {
+            border-color: var(--yellow);
+            background: white;
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(3, 105, 161, 0.1);
+        }
+
+        .menu-photo {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .menu-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .menu-card:hover .menu-photo img {
+            transform: scale(1.1);
+        }
+
+        .menu-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .menu-info h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.4rem;
+        }
+
+        .menu-info p {
+            margin: 0;
+            font-size: 0.95rem;
+            font-weight: 500;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="snow-canvas"></canvas>
+
+    <nav>
+        <div class="logo"><strong>SWEET SNOW</strong></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="news.html">News</a></li>
+        </ul>
+    </nav>
+
+    <section class="menu-section">
+        <h1 class="menu-title reveal">Bingsu Collection</h1>
+        <div class="menu-grid">
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu3.jpg" alt="Bingsu"></div>
+                <div class="menu-info"><h3>$12 || Strawberry Snow Bingsu</h3><p>The sweetest berry flavor!</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu1.jpg" alt="Bingsu"></div>
+                <div class="menu-info"><h3>$12 || Mango Snow Bingsu</h3><p>Sweet sun-ripened mango chunks and puree.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu4.jpg" alt="Bingsu"></div>
+                <div class="menu-info"><h3>$12 || Watermelon Snow Bingsu</h3><p>The refreshing and tastiest.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu5.jpg" alt="Bingsu"></div>
+                <div class="menu-info"><h3>$11 || Melon Snow Bingsu</h3><p>A sweet and creamy taste with slight refreshing end taste.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu6.jpg" alt="Bingsu"></div>
+                <div class="menu-info"><h3>$13 || Injoeime Snow Bingsu</h3><p>A tasty-tart taste.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu7.jpg" alt="Bingsu"></div>
+                <div class="menu-info"><h3>$13 || Sweet corn Snow Bingsu</h3><p>a tart yet sweet flavor taste.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu8.jpg" alt="Bingsu"></div>
+                <div class="menu-info"><h3>$12 || Black Sesame</h3><p>Nutty toasted sesame for a deep, rich flavor.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu9.jpg" alt="Bingsu"></div>
+                <div class="menu-info"><h3>$11 || Cinnamon Toast Snow Bingsu</h3><p>A sweet and crunchy flavor with a hint of tart.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu2.jpg" alt="Bingsu"></div>
+                <div class="menu-info"><h3>$12 || Oreo</h3><p>Milky drizzled feeling with creamy texture.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="menu-section">
+        <h1 class="menu-title reveal">Taiyaki & Specials</h1>
+        <div class="menu-grid">
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu10.jpg" alt="Taiyaki"></div>
+                <div class="menu-info"><h3>$2 || Red Bean Classic</h3><p>Sweet adzuki bean filling in a warm pastry.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu11.jpg" alt="Taiyaki"></div>
+                <div class="menu-info"><h3>$3 || Golden Custard</h3><p>Creamy, smooth vanilla custard filling.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu12.jpg" alt="Taiyaki"></div>
+                <div class="menu-info"><h3>$2 || Nutella Swirl</h3><p>Gooey chocolate hazelnut delight.</p></div>
+            </div>
+            <div class="menu-card reveal">
+                <div class="menu-photo"><img src="menu13.jpg" alt="Taiyaki"></div>
+                <div class="menu-info"><h3>$3 || Matcha Filling</h3><p>Earthyt green tea cream pastry.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
